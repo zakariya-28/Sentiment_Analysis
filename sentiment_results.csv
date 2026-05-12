@@ -1,0 +1,11 @@
+review,actual_sentiment,predicted_sentiment
+"This movie was absolutely amazing, loved the acting!",POSITIVE,POSITIVE
+"Terrible experience, the plot made no sense.",NEGATIVE,NEGATIVE
+"The cinematography was beautiful, but the story was weak.",NEGATIVE,NEGATIVE
+"I would definitely watch this again, highly recommended.",POSITIVE,POSITIVE
+Worst movie of the year. Waste of time.,NEGATIVE,NEGATIVE
+"It was an okay film, nothing special but not bad either.",POSITIVE,POSITIVE
+The direction was superb and the cast was perfect.,POSITIVE,POSITIVE
+I hated every minute of this film. So boring!,NEGATIVE,NEGATIVE
+A true masterpiece of modern cinema.,POSITIVE,POSITIVE
+Disappointing. The trailer was better than the movie.,NEGATIVE,NEGATIVE
